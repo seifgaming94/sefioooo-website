@@ -23,3 +23,31 @@
 @keyframes discordShine{0%,35%{transform:translateX(-60%)}75%,100%{transform:translateX(60%)}}
 @media(max-width:850px){.discord-3d-card{justify-self:center;width:min(100%,440px);margin-top:25px}.download-inner{align-items:flex-start}}
 @media(max-width:600px){.discord-3d-card{height:220px;transform:none}.discord-card-caption{left:15px;right:15px}.discord-copy .btn{margin-top:18px}}
+
+/* Version 2.0 screenshots and bilingual Security guide */
+.gallery-section{padding-top:95px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.gallery-card{overflow:hidden;border:1px solid #382247;border-radius:13px;background:linear-gradient(145deg,#1a1025,#0d0813);transition:transform .25s,border-color .25s}
+.gallery-card:hover{transform:translateY(-5px);border-color:#a653df}
+.gallery-image{display:block;position:relative;overflow:hidden;background:#090510;aspect-ratio:16/9}
+.gallery-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s,opacity .25s}
+.gallery-image:hover img{transform:scale(1.035);opacity:.72}
+.gallery-image span{position:absolute;right:12px;bottom:12px;padding:8px 10px;border:1px solid #b76be5;border-radius:6px;background:#160b22dd;color:#f3ddff;font-size:9px;letter-spacing:1px}
+.gallery-caption{padding:15px 16px 17px}
+.gallery-caption h3{font-size:15px;margin:0 0 7px}
+.gallery-caption p{font-size:11px;line-height:1.65;color:#a997b7;margin:0}
+.security-guide-section{border-block:1px solid #352041;background:radial-gradient(ellipse at 80% 0%,#2a1040 0%,#100817 55%,#0b0610 100%)}
+.security-guide{padding-top:100px;padding-bottom:105px}
+.security-intro{border:1px solid #9b5bc2;background:#24132f;border-radius:12px;padding:20px 22px;margin:-10px 0 22px;color:#e6d4f2}
+.security-intro strong{color:#e0a6ff;letter-spacing:.5px}
+.security-intro p{font-size:12px;line-height:1.85;color:#c6b2d3;margin:9px 0 0}
+.security-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.security-card{position:relative;border:1px solid #392448;border-radius:12px;padding:22px;background:linear-gradient(145deg,#1a1025,#100a17);overflow:hidden}
+.security-number{font-size:9px;letter-spacing:2px;color:#c77cff}
+.security-card h3{font-size:17px;margin:12px 0 15px;color:#f2e9fb}
+.security-card h3 small{display:block;margin-top:6px;color:#d19aff;font-size:12px;font-weight:600}
+.security-card p{font-size:11px;line-height:1.8;color:#ae9cbb;margin:10px 0 0}
+.security-card p b{color:#d9a5ff}
+.security-card p[dir="rtl"]{font-size:12px;line-height:2;color:#c7b5d3;text-align:right}
+@media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gallery-grid,.security-grid{grid-template-columns:1fr}.security-guide{padding-top:75px;padding-bottom:75px}.security-card{padding:18px}.gallery-section{padding-top:75px}.gallery-image{aspect-ratio:16/10}}
